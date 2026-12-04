@@ -1,0 +1,16 @@
+# Private/licensed inputs and credentials
+work/raw/
+work/private-data/
+raw.zip
+data/raw/
+.env*
+*.pem
+*.key
+*.duckdb
+*.db
+__pycache__/
+*.pyc
+*.nbc
+*.nbi
+# generated working results may contain granular market data
+outputs/

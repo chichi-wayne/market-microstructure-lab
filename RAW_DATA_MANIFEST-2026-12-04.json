@@ -1,0 +1,21 @@
+{
+  "research_date": "2026-12-04",
+  "timezone": "Asia/Taipei",
+  "source_archive": "raw.zip",
+  "sha256": "0b5c3150fbe090dbc333cfa63433d7579d86bee19c8cca295f3bd3ad2aaace6f",
+  "bytes": 21936271,
+  "stock_tick_csv_count": 800,
+  "source_description": "User-provided archive: YuanTa API transaction records, exchange market and industry snapshots, daily quotes and corporate master data. Access with authorized source. Raw archive not published.",
+  "core_window": "09:05:00-13:24:59",
+  "raw_fields": [
+    "stock_id",
+    "timestamp",
+    "price",
+    "volume",
+    "bid_price",
+    "ask_price",
+    "seq_no",
+    "in_out_flag"
+  ],
+  "public_data_policy": "Only derived aggregated research outputs; never publish raw tick files, reconstructed per-second arrays, per-event price records, or granular price paths."
+}

@@ -1,0 +1,460 @@
+{
+  "date": "2026-12-04",
+  "public_scope": "Only derived research results; no raw data, stock-level raw-equivalent event/window/price-path data or reconstructed second counts.",
+  "included": [
+    {
+      "path": "outputs/TOP800_成交大小分配.csv",
+      "bytes": 203856,
+      "sha256": "bc8768492ecc2d0991aa922c59ed7d4bfbb0c5a313287662d7c825be9bd40a92"
+    },
+    {
+      "path": "outputs/TOP800_逐檔.csv",
+      "bytes": 810828,
+      "sha256": "774ebcea86e264fb5d9293f546b9abc55bd68e2d802d9a529e26bc32793b9a56"
+    },
+    {
+      "path": "outputs/傳播模型_TOP800逐檔.csv",
+      "bytes": 885259,
+      "sha256": "ce397ba31cd96ab49408e5ed492553cfbd714179eaf39d65960aa5fe61720a06"
+    },
+    {
+      "path": "outputs/傳播模型_不同尺度傳播函數.csv",
+      "bytes": 8437,
+      "sha256": "ffff9e4e5b74c1bbeeb87e3664cce6bbdcc88eb80b854679ab606894739cf79a"
+    },
+    {
+      "path": "outputs/傳播模型_個股峰值與殘留.csv",
+      "bytes": 142217,
+      "sha256": "9921722565214690eebee300f9f4fb5befe4c4e00d107dbb5a89e9140db80524"
+    },
+    {
+      "path": "outputs/傳播模型_整體傳播函數.csv",
+      "bytes": 3888,
+      "sha256": "f42f23fa4599c131104afa90b36a19a59d8c31a5a481cb1a7ee0eda9f80268de"
+    },
+    {
+      "path": "outputs/傳播模型_模型比較.csv",
+      "bytes": 1235,
+      "sha256": "b1c455ccac1895d82dcc743c053b599502969219f909ffe249f6bdefd79401d3"
+    },
+    {
+      "path": "outputs/傳播模型_研究圖.png",
+      "bytes": 299430,
+      "sha256": "f95338096baa415417bcb613992992072766391042f544b0dfb2e91fd99cf775"
+    },
+    {
+      "path": "outputs/傳播模型_研究方法.md",
+      "bytes": 4999,
+      "sha256": "0295deee3e611856a437902d3477311ce533c9676ed74b6438f402bdbc6e708e"
+    },
+    {
+      "path": "outputs/傳播模型_逐檔傳播函數.csv",
+      "bytes": 1513064,
+      "sha256": "114853e7d7a4c104a8174200f900195372d4c597452332d209af092576048358"
+    },
+    {
+      "path": "outputs/傳播模型_配對模型比較.csv",
+      "bytes": 1416,
+      "sha256": "ab940d2703ddee2c1ef3bcaace8783259594f17a490fcc882cb797b97eeb2748"
+    },
+    {
+      "path": "outputs/價格衝擊半衰期_TOP800逐檔.csv",
+      "bytes": 839005,
+      "sha256": "f4a12bddc31247cac95e1e17b1ba856cb6b3c5cea0dffc0f04d15a2927329be8"
+    },
+    {
+      "path": "outputs/價格衝擊半衰期_同壓力配對估計.csv",
+      "bytes": 4461,
+      "sha256": "b20de2f1e7e5833e52ae23ef2d5f1f30bd6c2f775849ee69baaa93983ef30ba5"
+    },
+    {
+      "path": "outputs/價格衝擊半衰期_同壓力配對曲線.csv",
+      "bytes": 23295,
+      "sha256": "c9f8c92b8372403f4a25f1de29397ad08a6465d30565fc01ca70dcdc057629d0"
+    },
+    {
+      "path": "outputs/價格衝擊半衰期_整體估計.csv",
+      "bytes": 4234,
+      "sha256": "3d5b563fca4de493ce2f132f186c9181ab06d6728ac35c83f203f0fb80a7305b"
+    },
+    {
+      "path": "outputs/價格衝擊半衰期_整體曲線.csv",
+      "bytes": 19676,
+      "sha256": "0d1e5a74a08ce938d92efeca2f4def9795f726420a01948184f8e9d5bbf319b8"
+    },
+    {
+      "path": "outputs/價格衝擊半衰期_整體曲線.png",
+      "bytes": 246805,
+      "sha256": "d01c108a65e9d951f6847b9d9d4789befd94d0c87dc6069d826738d56add640b"
+    },
+    {
+      "path": "outputs/價格衝擊半衰期_方法.md",
+      "bytes": 5045,
+      "sha256": "9d95780e8d7a4ea4714691a8b694f6cf86805160b76ccb44e4b8e8c1a2e30243"
+    },
+    {
+      "path": "outputs/價格衝擊半衰期_逐檔曲線.csv",
+      "bytes": 5406007,
+      "sha256": "ffbb74949293034c033f4da6aa8ba1b0dce793df8f76b91f2e60eb1bfefc9eee"
+    },
+    {
+      "path": "outputs/分類代表案例.csv",
+      "bytes": 10640,
+      "sha256": "8a149d037d9db2c99d21f9b6a8f4a8bc96effe12fc9b27e213af5a9a9736718d"
+    },
+    {
+      "path": "outputs/分類摘要.csv",
+      "bytes": 1310,
+      "sha256": "09d2ced566fb1be53e0b488e576f321ee47341a09678472da447e756861652df"
+    },
+    {
+      "path": "outputs/多層次模型_TOP800法人公司資料.csv",
+      "bytes": 1701842,
+      "sha256": "59f553e574129940f6254064517b1c38d3a8d90e10e8b57b19e2e3adbe4772d7"
+    },
+    {
+      "path": "outputs/多層次模型_TOP800逐檔.csv",
+      "bytes": 816064,
+      "sha256": "9d87d07cb09d2de9bdf404c0c1b8ed7ec6c59124bacaf1278b89b18b4e8213cd"
+    },
+    {
+      "path": "outputs/多層次模型_公司微結構關聯.csv",
+      "bytes": 1508,
+      "sha256": "cc52b28a03664303f2251c94f6073dc967ac7f8003db54a1e71ad195868fd985"
+    },
+    {
+      "path": "outputs/多層次模型_整體模型比較.csv",
+      "bytes": 6330,
+      "sha256": "ceeb786deb56a15aa85dd0be2e61a9a5a111cff327395ee19df436a5b48b3413"
+    },
+    {
+      "path": "outputs/多層次模型_未限制外推敏感度.csv",
+      "bytes": 6335,
+      "sha256": "6c69c10f21b0fcc7449cee2dba4f1245d417b5745cb9c8de574201654d11ced2"
+    },
+    {
+      "path": "outputs/多層次模型_法人微結構關聯.csv",
+      "bytes": 2767,
+      "sha256": "576817ae1b6c2d62047b32b9f5aaed69ae76ff86912404352b55121f26b423dc"
+    },
+    {
+      "path": "outputs/多層次模型_產業分組比較.csv",
+      "bytes": 167329,
+      "sha256": "ffd2b7f9933d799bda8f426fed6cfaff76ebf33988ff0c0731746f145e197392"
+    },
+    {
+      "path": "outputs/多層次模型_產業對應.csv",
+      "bytes": 39487,
+      "sha256": "5bc5b007046e2a5e642c199853ac83be1ed1b80dce765ff9a4510ac03ea31bf8"
+    },
+    {
+      "path": "outputs/多層次模型_研究圖.png",
+      "bytes": 280789,
+      "sha256": "b795735163f1c34eaa5771a998c9d9c063dfdff6569a0dad1e09546792a9c7f2"
+    },
+    {
+      "path": "outputs/多層次模型_研究方法.md",
+      "bytes": 7086,
+      "sha256": "98036c4aa2c49b711b27199737a2f8c6e2475c99856edc56d898395e13d363de"
+    },
+    {
+      "path": "outputs/多層次模型_逐股模型比較.csv",
+      "bytes": 1357721,
+      "sha256": "d18b50c773f68de1fec9a99f4a692d28b992713aea210a00c92d3080aade53b8"
+    },
+    {
+      "path": "outputs/多層次模型_配對改善.csv",
+      "bytes": 9868,
+      "sha256": "2f850a64290f6cc54073aebd5cf855689cbe7c7f5ebd0bfe6ab225dab978f7e4"
+    },
+    {
+      "path": "outputs/多層次模型_非線性同股差異.csv",
+      "bytes": 2658,
+      "sha256": "218b001dcf9f1daad846a7973972ef5b59c42b76415a0eee1f7a24922856681c"
+    },
+    {
+      "path": "outputs/多層次模型_非線性與狀態係數.csv",
+      "bytes": 1730841,
+      "sha256": "bce7dbdf4a7a9702ec1df7f1af810c31d70a95275598fd728eb8e24f17ca18bb"
+    },
+    {
+      "path": "outputs/多層次模型_非線性與狀態摘要.csv",
+      "bytes": 8425,
+      "sha256": "c8f4e2761697669a4c6ed1e50652766df51cb2add59097811b1e1555b426dd86"
+    },
+    {
+      "path": "outputs/微結構因子_TOP800參與紀錄.csv",
+      "bytes": 841866,
+      "sha256": "dbe2efe4a410c9b6fb56b0ea27dc42ef006805ebebbea4a8723a3734d7506527"
+    },
+    {
+      "path": "outputs/微結構因子_交叉股票因子序列.csv",
+      "bytes": 357806,
+      "sha256": "b3ab723e17c0b776224371dedad0a55ba0afae2ea923877e33d3adf169ecbe03"
+    },
+    {
+      "path": "outputs/微結構因子_分離股票低波動敏感度.csv",
+      "bytes": 1226,
+      "sha256": "4249d2c0986eccb03cfb4f6a91e930d53f039d8999c8ba79bcac80a759ab489e"
+    },
+    {
+      "path": "outputs/微結構因子_分離股票因子回歸.csv",
+      "bytes": 531570,
+      "sha256": "9d9eb16e2a58cd2b4b1a2a0bd8f6d5eea1c414c20eeae396e1f5a43bf1cd2aa0"
+    },
+    {
+      "path": "outputs/微結構因子_分離股票因子回歸摘要.csv",
+      "bytes": 1294,
+      "sha256": "2a5cee51ffa0df10a46fce33a60cbf581237692d2ae664cd3ec41386c6346748"
+    },
+    {
+      "path": "outputs/微結構因子_因子報酬摘要.csv",
+      "bytes": 78451,
+      "sha256": "dc3985a49a372321bd8c0a1b127b3916c91a697799e9ed90496f702333cfbac8"
+    },
+    {
+      "path": "outputs/微結構因子_因子報酬時間序列.csv",
+      "bytes": 4667569,
+      "sha256": "7b0919df97983a32ce2f63836dcca07f276901b4a7f504361195337afac90d88"
+    },
+    {
+      "path": "outputs/微結構因子_報價價差摩擦診斷.csv",
+      "bytes": 188749,
+      "sha256": "b35e50d605908dddbd457f38735aa2caa70418cf24c1c8a1f9161e85171d4384"
+    },
+    {
+      "path": "outputs/微結構因子_延遲進場摘要.csv",
+      "bytes": 3721,
+      "sha256": "c911389c5da3c8daa9b7c8d6ff799ad0bf94cc271b3d3b7d064b7459d654e3b7"
+    },
+    {
+      "path": "outputs/微結構因子_延遲進場敏感度.csv",
+      "bytes": 1727686,
+      "sha256": "ad426ee377c500ebe7eb7cab8bd45b3c5606cc53f07e8a680842eff0a607e2f3"
+    },
+    {
+      "path": "outputs/微結構因子_成交報價差異分解.csv",
+      "bytes": 228140,
+      "sha256": "b34815627ae92f5a7804990824c8e78434eb18e5e98fda8ec557637de92c1ada"
+    },
+    {
+      "path": "outputs/微結構因子_橫斷面係數.csv",
+      "bytes": 3407884,
+      "sha256": "91846eb47a3b1d5d0b177b55c3bc9f84dce0a6caa124ef260982b1b08d08af4c"
+    },
+    {
+      "path": "outputs/微結構因子_橫斷面係數摘要.csv",
+      "bytes": 48804,
+      "sha256": "06e5751a1c7d5a0e5636ab77ca7fc8b9dd35386bae8bbfa58b699f6da8695e91"
+    },
+    {
+      "path": "outputs/微結構因子_研究圖.png",
+      "bytes": 237937,
+      "sha256": "f7b5a8621de421ea0e3b9f0c4335dc94c8cfde2c71ce855d5eb534b104c3a50f"
+    },
+    {
+      "path": "outputs/微結構因子_研究方法.md",
+      "bytes": 5986,
+      "sha256": "2efe6780fadc8ee69881ea6fde1d29e5602b8d4477908ed2adca9e838987ae25"
+    },
+    {
+      "path": "outputs/成交異常事件_TOP800覆蓋.csv",
+      "bytes": 35923,
+      "sha256": "0135fd6c4c5c58e1f1a2ec7f27097e5209939c68cfe3359da2d23827a300c068"
+    },
+    {
+      "path": "outputs/成交異常事件_TOP800逐檔曲線.csv",
+      "bytes": 807912,
+      "sha256": "b5eba7fe892a7711a592c3110152e6867843acd822e7db2091f33af880b989a4"
+    },
+    {
+      "path": "outputs/成交異常事件_價格代理敏感度.csv",
+      "bytes": 4821,
+      "sha256": "bd1ab805143e21c7c64fc2203378dbd414144d035c10c5eae96e777ffbe9eb15"
+    },
+    {
+      "path": "outputs/成交異常事件_同壓力配對摘要.csv",
+      "bytes": 4355,
+      "sha256": "3bc01fd09e49e4cf9cdded86623a0f3b45ae58ec689242e1a1c1c07ec44349a3"
+    },
+    {
+      "path": "outputs/成交異常事件_研究方法.md",
+      "bytes": 5087,
+      "sha256": "cbb95401689b2ad4141aee6621c9a57ff2082dabd9aa7a06b4930e2b4097d100"
+    },
+    {
+      "path": "outputs/成交異常事件_衝擊曲線.png",
+      "bytes": 238277,
+      "sha256": "5506fc4624510bc9a7afa023e60ee2994d975ed4521a86b2245947c87440e7d7"
+    },
+    {
+      "path": "outputs/成交異常事件_衝擊曲線摘要.csv",
+      "bytes": 15770,
+      "sha256": "1c4ec69533c1d999d5a4fc34fd669db46b702684ecb12970f138a7c310ed4a0c"
+    },
+    {
+      "path": "outputs/狀態空間模型_TOP800覆蓋.csv",
+      "bytes": 177972,
+      "sha256": "55dc9a98f68e0ea077040519c4d1a92cd0a21b2d27a72bb6d18585ba43c78a60"
+    },
+    {
+      "path": "outputs/狀態空間模型_TOP800選擇及辨識.csv",
+      "bytes": 272279,
+      "sha256": "f05393a74862806c49cb2eccbe1e48e3197d9ad0937de62092c81f5b3257756a"
+    },
+    {
+      "path": "outputs/狀態空間模型_一秒解析度敏感度.csv",
+      "bytes": 102186,
+      "sha256": "57d4466a0030bd8b6a368b8ac4dca9a6f9b3b470297a6497fa29b98427d093a0"
+    },
+    {
+      "path": "outputs/狀態空間模型_價格代理敏感度.csv",
+      "bytes": 244673,
+      "sha256": "6b42c21e9795eeba653dd72a7f7316d488a5eb8114e3464db45809a8834999ec"
+    },
+    {
+      "path": "outputs/狀態空間模型_整體模型比較.csv",
+      "bytes": 1085,
+      "sha256": "965671cd8f458c52a398c5e2931a3602fe1a37074e64d13106d6660197326ee3"
+    },
+    {
+      "path": "outputs/狀態空間模型_永久暫時成分摘要.csv",
+      "bytes": 4691,
+      "sha256": "c1e71315a719e1af8a0b416fe201c76c86ce5b9d1413e8a4298488d46c621b79"
+    },
+    {
+      "path": "outputs/狀態空間模型_研究圖.png",
+      "bytes": 161106,
+      "sha256": "dd3fa309a817a7fcff33c013308d7a2db04f1d86f09c5bbda6b3cb63d5e9a19c"
+    },
+    {
+      "path": "outputs/狀態空間模型_研究方法.md",
+      "bytes": 6576,
+      "sha256": "011dbaf3c384e7dc2de76883eac1a6e7db0eb61e0287a182013b537ad6771336"
+    },
+    {
+      "path": "outputs/狀態空間模型_逐股五模型.csv",
+      "bytes": 2222702,
+      "sha256": "5abd185f263ae8167d8b87afa5be5debd9031fcfe139c6695bc444b98aa4a767"
+    },
+    {
+      "path": "outputs/狀態空間模型_配對模型比較.csv",
+      "bytes": 7414,
+      "sha256": "c1498106a4a53c03ff7a6406161e5b4ce1168fda34b914c6cd62445b82cb90dc"
+    },
+    {
+      "path": "outputs/秒級Poisson_TOP800.csv",
+      "bytes": 1403504,
+      "sha256": "5fa4ce2bbba1d6f188670a8a4e14951a1ba0293bdde56132b2c25219db6b155b"
+    },
+    {
+      "path": "outputs/秒級研究_代表案例.csv",
+      "bytes": 4510,
+      "sha256": "35745b51edf2efeb0e196e6e3a3364f5c2e49c5eeb069c7d6d905c78f863e1b6"
+    },
+    {
+      "path": "outputs/秒級研究_分類及模型摘要.csv",
+      "bytes": 2049,
+      "sha256": "3d6a977d5a45d9ddd1e49df7c6deadb58b15f650e984b738c32eed7689584d7c"
+    },
+    {
+      "path": "outputs/秒級研究_方法與結果.md",
+      "bytes": 6859,
+      "sha256": "5f3b6d3428a992fb49cc53aa4569f67f1a71c72bd525b4a271195d60880bd7fe"
+    },
+    {
+      "path": "outputs/聯合模型_TOP800估計.csv",
+      "bytes": 344665,
+      "sha256": "f06b71323ef0f2025272bf959c8e7a76a608c816719a1ef7526f04170e002109"
+    },
+    {
+      "path": "outputs/聯合模型_參數摘要.csv",
+      "bytes": 2469,
+      "sha256": "91209641f01a0d07a9e861263152612ae168a7aa2759bf7339faa72d4dade1f1"
+    },
+    {
+      "path": "outputs/聯合模型_研究方法.md",
+      "bytes": 2669,
+      "sha256": "f46c3086c7af9ad7aa4ba80c67548f1e5e976cdcc0890006046fa08b580dc094"
+    },
+    {
+      "path": "outputs/聯合模型_配對比較.csv",
+      "bytes": 1401,
+      "sha256": "faf2b51440ff5daa35410f414f292f74924029a737d5e9f4408566a4c6932a67"
+    },
+    {
+      "path": "outputs/階層模型_TOP800覆蓋.csv",
+      "bytes": 102813,
+      "sha256": "c26304439f4b24e9a55a45a9fb06e6e952f935aabdb55ed05490b25462654c2a"
+    },
+    {
+      "path": "outputs/階層模型_低波動敏感度.csv",
+      "bytes": 5436,
+      "sha256": "ca16dd0932ef749cc16bc7808a0fe3c04924b5222f1382e854911575077741c5"
+    },
+    {
+      "path": "outputs/階層模型_個股傳播係數.csv",
+      "bytes": 377964,
+      "sha256": "f88e1139a47653218efa7d727da817624990f019ac3c939ba2bed15f31395307"
+    },
+    {
+      "path": "outputs/階層模型_公司特徵分組.csv",
+      "bytes": 76570,
+      "sha256": "c06e104186ab4f24333802d06f6067cbc8d1a474302bda3bf3e39cba79a30f3d"
+    },
+    {
+      "path": "outputs/階層模型_共同因子基準.csv",
+      "bytes": 641296,
+      "sha256": "b983be440e3e127be9373ded2d20dbe52f5804f7cd462ae7dc89ccaa493bcd1a"
+    },
+    {
+      "path": "outputs/階層模型_整體比較.csv",
+      "bytes": 12353,
+      "sha256": "d4cd22677b956112924f890cf81b4b6e308c58214d67d5975d53e1ab120dbb24"
+    },
+    {
+      "path": "outputs/階層模型_整體比較含共同因子基準.csv",
+      "bytes": 27611,
+      "sha256": "0ba9c1553aa45ed17e253e7bf40a3d2c89c95883660256775d4ecbb88325e143"
+    },
+    {
+      "path": "outputs/階層模型_研究圖.png",
+      "bytes": 216710,
+      "sha256": "2545d1a555fc7a2fc489efa59e442653e230230cd2c3871ea8740e28b45c677a"
+    },
+    {
+      "path": "outputs/階層模型_研究方法.md",
+      "bytes": 4765,
+      "sha256": "89ce2056474111053dd9d8ded0d820696fd89a99b8f1f8844a856122e34a43bc"
+    },
+    {
+      "path": "outputs/階層模型_調參.csv",
+      "bytes": 2173,
+      "sha256": "c088d276a41c6ad46b8e8885a7e3535aa604fcbad26b8a4438c7f2f0a0317f2d"
+    },
+    {
+      "path": "outputs/階層模型_逐股比較.csv",
+      "bytes": 1409477,
+      "sha256": "363d8582a9585916895214a78d4d6602efa73560e9845912a9d5dfee62b1111a"
+    },
+    {
+      "path": "outputs/階層模型_配對比較.csv",
+      "bytes": 26341,
+      "sha256": "bc849475aafa78713f736367ab6672b5bf1766f69cc55e89076be03576ae5f71"
+    }
+  ],
+  "excluded_granular_outputs": [
+    "TOP800_分時.csv",
+    "TOP800_大單事件60秒.csv",
+    "傳播模型_測試期預測.csv",
+    "半衰期_事件衝擊陣列.npz",
+    "微結構因子_30秒核心因子權重.csv",
+    "成交異常事件_同壓力配對.csv",
+    "成交異常事件_逐筆窗口.csv",
+    "狀態空間模型_九豪鉅祥路徑.png",
+    "狀態空間模型_濾波價格路徑.csv",
+    "狀態空間模型_濾波價格路徑.csv.gz",
+    "秒級研究_60秒窗口.csv",
+    "秒級研究_原始計數陣列.npz"
+  ]
+}

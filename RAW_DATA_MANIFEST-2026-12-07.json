@@ -1,0 +1,13 @@
+{
+  "research_date": "2026-12-07",
+  "source_archive": "raw.zip",
+  "sha256": "4e558df54263438812802894147a8e9c91be0a5e94462eb235c4901a5b410f26",
+  "bytes": 15739334,
+  "files": 832,
+  "tick_csv_count": 800,
+  "notes": [
+    "Private local only; no credentials, SDK, certificates or raw public upload.",
+    "Daily benchmark close/open files were stale (last trade date 2026-12-04) and excluded; refresh required for comparable opening-gap analysis.",
+    "Exchange files downloaded; table-level verification still required."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "research_date": "2026-12-09",
+  "source_archive": "raw.zip",
+  "sha256": "53c6cab8d81e79ebaf7220f1fbbced7048eb83003102e71f79705a82bf9452ce",
+  "bytes": 15109469,
+  "files": 834,
+  "tick_csv_count": 800,
+  "raw_policy": "Private local only; no credentials or raw public upload."
+}

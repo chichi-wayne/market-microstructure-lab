@@ -6,4 +6,7 @@
 - [既有研究基礎與資料限制](../CHECKPOINT-2026-12-04.md)
 - [日內開盤資訊吸收研究](../intraday/README.md)
 
-目前僅有 Day001 單日資料，尚無跨日實證結論。原始行情保留本機。
+目前已有五日、四次跨日轉移。承接分類的次日溢酬尚不穩定；周間研究需更多日期。原始行情保留本機。
+
+- [承接因子分析](ABSORPTION-FACTOR.md) · [異常承接樣本外分析](UNEXPECTED-ABSORPTION.md)
+- [Day003–005衍生結果](Day003-005-derived-results.zip) · [Day005五日研究紀錄](../DAY005-REPORT.md)

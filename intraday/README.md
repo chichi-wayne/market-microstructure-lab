@@ -12,3 +12,8 @@ Day 001–005：2026-12-04、07、08、09、10 TOP800。
 - [流動性與價格衝擊](LIQUIDITY-IMPACT-FIVE-DAYS.md) · [結果與曲線](Day003-005-derived-results.zip)
 - [Hawkes標記](MARKED-HAWKES.md) · [階層Kalman](HIERARCHICAL-KALMAN.md)
 - [每日摘要及逐檔模型估計壓縮包](Day003-005-derived-results.zip) · [重現程式](../Day003-005-models.zip)
+
+## V3：時變流動性與衝擊衰減（五日歷史留出）
+- [四方向與聯合模型 V3 研究報告](INTRADAY-V3-REPORT.md) · [研究圖](V3-research-chart.png)
+- [模型與凍結參數](V3-models-and-frozen-parameters.zip) · [衍生結果](V3-derived-results.zip)
+- D4/5 為已探索歷史留出；D6 尚未見，參數已凍結，正式新日驗證待資料。
